@@ -1,10 +1,12 @@
 class Employee3 {
     private String name;
     private int id;
+    private int age;
 
-    public Employee3(String name, int id) {
+    public Employee3(String name, int id,int age) {
         this.name = name;
         this.id = id;
+        this.age = age;
     }
 
     public String getName() {
